@@ -3,7 +3,7 @@
 </p>
 
 ## Hi, I'm Metin Mert
-https://metin-mert-turan.vercel.app/
+https://portfolyo-sitesi-xi.vercel.app/
 
 I'm a third-year AI engineering student at Adana Alparslan Türkeş Science and Technology University. I build systems that turn noisy images, audio and time series into decisions.
 

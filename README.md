@@ -3,7 +3,7 @@
 </p>
 
 ## Hi, I'm Metin Mert
-metoolok.github.io
+
 
 I'm a third-year AI engineering student at Adana Alparslan Türkeş Science and Technology University. I build systems that turn noisy images, audio and time series into decisions.
 
